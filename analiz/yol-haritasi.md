@@ -39,19 +39,19 @@ Her videonun `meta.json`'ına `"deney": "<kod>"` alanı yazılır. `analiz/yayin
 | Kod | Deney | Kurulum | Başlangıç | Karar ölçütü |
 |---|---|---|---|---|
 | D1-kisa | Kısa format | Partideki 7 videonun 4'ü **32–40 sn** (3–4 bilgi, 70–90 kelime); 3'ü 48–55 sn (`D1-uzun`). Kısa ve uzun videolar günlere dönüşümlü dağılsın. | 7–13 Ara | Kısa grubun izlemeyi seçme ve ort. izlenme % medyanı uzun gruptan 5 puan iyiyse kısa format varsayılan olur. 2 parti (14 video) sonra karar. |
-| D2-soru | Yorum sorusu | Son cümle izleyiciye o yerle ilgili cevaplanabilir bir soru sorsun ("Sence hangisi daha büyük: …?"). Kapanışta `cta` kutusunda soru yazılsın. Partinin yarısında uygula (`D2-soru`), diğer yarısında mevcut paylaşım çağrısı (`D2-yok`). | 14–20 Ara | Soru olan videolarda yorum/izlenme oranı belirgin şekilde yüksekse (en az 2 kat) kalıcı olur. |
+| D3-yazi | Üst kanca yazısı (Ali onayladı, 2026-12-02) | Partideki 4 videoda (`D3-yazi`) ilk sahnede ekranın üst bölümünde (xy≈[540, 300], anchor middle, size 64–80, ink renk, kırmızı vurgulu tek kelime olabilir) 3–7 kelimelik kanca yazısı olsun; yazı ilk karede görünür ve ilk sahne boyunca kalır. Loop için kapanış sahnesi (açılış kadrajına dönen) aynı yazıyı taşır. Yazı soru ya da iddia olabilir ("Brezilya > ABD?", "Türkiye'nin sınırı 17 km"); rakamlar anlatımla birebir aynı olur. Diğer 3 videoda yazı olmaz (`D3-yok`). D1 ile çapraz dağıt: kısa+yazı 2, kısa+yok 2, uzun+yazı 2, uzun+yok 1. Yazı Rota'ya, haritadaki etiketlere veya altyazıya değmemeli (kontrol karesinde bak). | 7–13 Ara | Yazılı grubun izlemeyi seçme medyanı yazısız gruptan 4+ puan iyiyse kalıcı olur. 2 parti (14 video) sonra karar. |
+| D2-soru | Yorum sorusu | Son cümle izleyiciye o yerle ilgili cevaplanabilir bir soru sorsun ("Sence hangisi daha büyük: …?"). Kapanışta `cta` kutusunda soru yazılsın. Partinin yarısında uygula (`D2-soru`), diğer yarısında mevcut paylaşım çağrısı (`D2-yok`). | 21–27 Ara (D1 bitince) | Soru olan videolarda yorum/izlenme oranı belirgin şekilde yüksekse (en az 2 kat) kalıcı olur. |
 
-D1 ve D2 aynı partide çakışırsa kodları `+` ile birleştir (ör. `D1-kisa+D2-soru`).
+Aynı anda en fazla 2 deney (şu an D1 ve D3) çalışır. Bir videoda birden çok deney varsa kodları `+` ile birleştir (ör. `D1-kisa+D3-yazi`).
 
 ## Sıradaki adımlar (deney kuyruğu)
-- **D3 – Üst kanca metni:** İlk 3 sn'de ekranın üst bölümünde (y≈250–400) 3–7 kelimelik kısa kanca metni ("Brezilya > ABD?"). Bu, GUNLUK.md'deki "ortalanmış dev başlık YOK" kuralıyla çelişebilir: Ali onaylamadan BAŞLATMA (bkz. Ali'nin kararları).
 - **D4 – Seri ve bağlantı:** Tuhaf Sınırlar ve "Harita yalan söylüyor" gibi seriler sürsün. Her seri bölümünün "Related video" alanı bir önceki bölüme bağlansın (Studio'da elle yapılır ya da yükleme betiğine eklenir; Ali'nin kararı).
 - **D5 – Konu türü:** "Gerçek boyut / harita yanılgısı" videolarının ortalama izlenme yüzdesi daha yüksek mi? (Haritan sana yalan söylüyor %57,5, Okuldaki harita %55,4, Endonezya %58,6; Brezilya %41,3, Yeni Zelanda %43,5.) Veri karışık: kalıcı karar yok; analiz her hafta bakar.
 
 ## Ali'nin kararları (bekleyen)
-1. **D3 üst kanca metni** tasarım kuralına istisna olarak denensin mi?
+1. ~~D3 üst kanca metni~~ — **onaylandı (Ali, 2026-12-02)**, 7–13 Aralık partisinden itibaren deneniyor. GUNLUK.md'deki "ortalanmış dev başlık YOK" kuralına yalnızca D3-yazi videoları için istisna.
 2. **Ses kalitesi:** Seslendirmeyi bir video için dinleyip değerlendir. İstersen daha doğal bir Türkçe ses ya da kendi sesin A/B denenebilir.
-3. **Feed'e girmeyen videolar:** Kilimanjaro (biDn-ExomTs) ve Diomede (cR5DO5r3kP0) için Studio'da bir uyarı veya kısıtlama var mı bak. Sorun bulunmazsa yeniden yükleme düşünülebilir.
+3. **Feed'e girmeyen videolar:** Kilimanjaro (biDn-ExomTs) ve Diomede (cR5DO5r3kP0) Studio'da herkese açık, kısıtlama/telif uyarısı görünmüyor (2026-12-02 kontrolü). Neden bilinmiyor. Analiz görevi bu durumun tekrar edip etmediğini izler; tekrar ederse ortak özellik aranır.
 4. **Related video bağlantısı:** Yükleme betiğine (tools/youtube_yukle.py) eklensin mi, yoksa Studio'da elle mi yapılacak?
 
 ## Deney geçmişi

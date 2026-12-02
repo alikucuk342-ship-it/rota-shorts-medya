@@ -16,3 +16,4 @@ Not: Veri az (YouTube'da 7 Short; tutma grafiği 6 videoda hazır, Van Gölü'nd
 - U3 [Muhtemel] Başlığın ilk 40 karakterinde ve ilk cümlede yer adı (41 videoda: adlı başlık %50,3, adsız %43,8 kaydırılmama).
 - U4 Kanıt (rakam/görsel) en geç 3. saniyede ekranda.
 - D1 deneyi: 7 videonun 4'ü 32–40 sn (70–90 kelime, 3–4 bilgi; meta.json "deney":"D1-kisa"), 3'ü 48–55 sn ("D1-uzun"); günlere dönüşümlü. yayin-gunlugu.csv satırının sonuna ;<deney kodu> ekle.
+- D3 deneyi (Ali onayladı): 4 videoda ilk sahnede ekranın üst bölümünde (xy≈[540,300], size 64–80) 3–7 kelimelik kanca yazısı ("D3-yazi"), 3 videoda yok ("D3-yok"). D1 ile çapraz: kısa+yazı 2, kısa+yok 2, uzun+yazı 2, uzun+yok 1. Kapanış sahnesi de aynı yazıyı taşır (loop). Rakamlar anlatımla birebir aynı; yazı Rota'ya/etiketlere/altyazıya değmez. meta.json "deney" örn. "D1-kisa+D3-yazi".
