@@ -1,71 +1,71 @@
 1
-00:00:00,000 --> 00:00:01,270
+00:00:00,000 --> 00:00:01,310
 Bolivya'nın hiç denizi yok,
 
 2
-00:00:01,290 --> 00:00:04,290
+00:00:01,330 --> 00:00:04,300
 ama yaklaşık beş bin kişilik bir donanması var.
 
 3
-00:00:04,411 --> 00:00:07,781
+00:00:04,421 --> 00:00:07,801
 Güney Amerika'da denize kıyısı olmayan yalnızca iki ülke var;
 
 4
-00:00:07,801 --> 00:00:09,141
+00:00:07,821 --> 00:00:09,151
 Bolivya ve Paraguay.
 
 5
-00:00:09,261 --> 00:00:10,721
+00:00:09,271 --> 00:00:10,761
 Üstelik Bolivya'nın eskiden,
 
 6
-00:00:10,741 --> 00:00:14,081
+00:00:10,781 --> 00:00:14,251
 yaklaşık dört yüz kilometrelik bir Pasifik kıyısı vardı.
 
 7
-00:00:14,200 --> 00:00:16,560
+00:00:14,370 --> 00:00:16,810
 Bu kıyıyı, bin sekiz yüz yetmiş dokuzda başlayan
 
 8
-00:00:16,580 --> 00:00:21,590
+00:00:16,830 --> 00:00:21,960
 Pasifik Savaşı'nda Şili'ye kaybetti; o kıyıda bugün Şili'nin liman kenti Antofagasta var.
 
 9
-00:00:21,704 --> 00:00:23,804
+00:00:22,073 --> 00:00:24,103
 Kayıp, bin dokuz yüz dörtte imzalanan
 
 10
-00:00:23,824 --> 00:00:25,834
+00:00:24,123 --> 00:00:26,123
 barış antlaşmasıyla kesinleşti.
 
 11
-00:00:25,955 --> 00:00:28,025
+00:00:26,244 --> 00:00:28,334
 Bin dokuz yüz altmış üçte kurulan donanma,
 
 12
-00:00:28,045 --> 00:00:31,695
+00:00:28,354 --> 00:00:32,004
 bugün Titikaka Gölü'nde ve ülkenin nehirlerinde görev yapıyor.
 
 13
-00:00:31,812 --> 00:00:33,322
-Ülke her yıl yirmi üç Mart'ta,
+00:00:32,122 --> 00:00:33,212
+Her yıl yirmi üç Mart'ta,
 
 14
-00:00:33,342 --> 00:00:35,102
-Deniz Günü'nü anıyor.
+00:00:33,232 --> 00:00:36,012
+ülkede Deniz Günü törenleri yapılıyor.
 
 15
-00:00:35,226 --> 00:00:38,286
+00:00:36,133 --> 00:00:39,133
 İki bin on sekizde Uluslararası Adalet Mahkemesi ise,
 
 16
-00:00:38,306 --> 00:00:42,506
+00:00:39,153 --> 00:00:43,273
 Şili'nin deniz çıkışı için müzakereye zorunlu olmadığına karar verdi.
 
 17
-00:00:42,620 --> 00:00:44,040
+00:00:43,388 --> 00:00:44,808
 Yani Bolivya'nın denizi yok,
 
 18
-00:00:44,060 --> 00:00:46,640
+00:00:44,828 --> 00:00:47,408
 ama donanması ve deniz özlemi hâlâ var.
