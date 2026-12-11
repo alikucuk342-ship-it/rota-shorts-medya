@@ -1,21 +1,23 @@
-Güncelleme: 2026-12-02
+Güncelleme: 2026-12-11
 
 # 1 Dakika Coğrafya — Yol haritası
 
 Bu dosyayı iki görev kullanır. **Shorts üretim görevi** (Perşembe) "Uygulanacaklar" ve "Aktif deneyler" bölümlerini uygular. **Haftalık analiz görevi** (Çarşamba) deneyleri ölçer, bu dosyayı günceller ve `oneriler.md`'yi buradan türetir. Bu dosyadaki hiçbir madde KONU KURALI'nın (her video tek bir yer), doğruluk ve kaynak kurallarının veya KANAL KİLİDİ'nin önüne geçemez.
 
 ## Hedefler (4 hafta: 2026-12-30'a kadar)
-Başlangıç değerleri: 01.10–01.12.2026 dönemi, 41 Short.
+Başlangıç değerleri: 01.10–01.12.2026 dönemi, 41 Short. "Şimdi" değerleri: son 28 gün (11.11–08.12.2026), bu dönemde 150'den fazla izlenme alan 26 Short'un video bazlı medyanı (Studio Advanced mode, 2026-12-11).
 
-| Ölçüt | Başlangıç | Hedef |
-|---|---|---|
-| İzlemeyi seçme (kaydırılmama) medyanı | %47,7 | %55+ |
-| Ortalama izlenme yüzdesi | %44,3 | %55+ |
-| Video başına izlenme medyanı | 1.281 | 2.000+ |
-| En iyi video | 2.041 | 5.000+ (en az 1 video) |
-| Beğeni / izlenme | %0,8 | %1,5+ |
-| Yorum (dönem toplamı) | 11 | haftada 10+ |
-| Abone (2 ay) | +26 | haftada +15 |
+| Ölçüt | Başlangıç | Şimdi (2026-12-11) | Hedef |
+|---|---|---|---|
+| İzlemeyi seçme (kaydırılmama) medyanı | %47,7 | %45,1 (02–08.12 haftası: %40,7) | %55+ |
+| Ortalama izlenme yüzdesi | %44,3 | %39,2 (hafta: %35,8) | %55+ |
+| Video başına izlenme medyanı | 1.281 | 1.156 (hafta: 1.156) | 2.000+ |
+| En iyi video | 2.041 | 1.478 (28 gün içinde) | 5.000+ (en az 1 video) |
+| Beğeni / izlenme | %0,8 | %0,59 medyan, %0,74 toplam | %1,5+ |
+| Yorum (dönem toplamı) | 11 | 28 günde 3, son hafta 0 | haftada 10+ |
+| Abone (2 ay) | +26 | 28 günde +17, son hafta +5 | haftada +15 |
+
+Not: Yeni formatın (U1–U3 + D1/D3) ilk ölçülebilir videosu Mısır (10.12): kaydırılmama %66,1, ort. izlenme %44,9, 1.281 izlenme (1 gün). Bu tek bir video olduğu için hedef tablosuna katılmadı.
 
 ## Teşhis: neden her video ~1.300 izlenmede duruyor?
 1. **Tavan etkisi [Kesin]:** 41 videonun izlenme medyanı 1.281, en iyisi 2.041. Shorts akışı her videoyu küçük bir gruba gösteriyor, bu testi geçemeyen video yayılmıyor (vidIQ'nun tarifi, YouTube'un resmî açıklaması değil). Videolar test grubundan çıkamıyor; sorun konu seçiminden çok ilk saniyeler ve tutma.
@@ -26,26 +28,30 @@ Başlangıç değerleri: 01.10–01.12.2026 dönemi, 41 Short.
 6. **Etkileşim çağrısı zayıf [Kesin]:** 2 ayda 11 yorum, 7 paylaşım, beğeni oranı %0,8. Videolar izleyiciye bir soru bırakmıyor.
 7. **İki video akışa hiç girmedi [Kesin / nedeni bilinmiyor]:** Kilimanjaro (20.11) 4 izlenme, Diomede (12.11) 75 izlenme; ikisi de herkese açık. Kilimanjaro'nun izlenmelerinin hiçbiri Shorts akışından gelmemiş.
 8. **Ses [Tahmin]:** Seslendirme sentetik (piper Türkçe). Etkisi veriyle ölçülmedi.
+9. **Üçüncü video akışa girmedi: Lesotho [Kesin / nedeni bilinmiyor] (2026-12-11):** Lesotho (r-ZgFz-m3dA, D1-kisa+D3-yazi) 08.12 18:00'de herkese açık yayınlandı. 11.12 sabahına kadar 0 izlenme aldı (Studio'nun "tipik" aralığı ~1.000). Görüntüde sorun yok: ilk karede harita ve yazı var, sessizlik yok. Bu durum Kilimanjaro (20.11) ve Diomede (12.11) ile birlikte 3. kez yaşanıyor. Kilimanjaro ile ortak yanı: Afrika, yükselti/dağ konusu [Tahmin]. Ayrıca Lesotho, Studio'ya göre planlanandan 1 gün geç yayınlandı (aşağıda 10. madde).
+10. **Yayın takvimi kayıyor, araya pipeline dışı videolar giriyor [Kesin] (2026-12-11):** yuklenenler.csv'de 7–13.12 tarihli 7 videonun Studio'daki tarihleri farklı: Lesotho 08.12, Mısır 10.12, Maldivler 11.12, Hudson 13.12, Bolivya 16.12, Sülün 17.12. Aralarda pipeline'da kaydı olmayan 5 video var: Grönland (07.12, yObp6J2Blbw), Baarle "Tuhaf Sınırlar #3" (09.12, W3_xCVByafY), Fransa saat dilimleri (12.12, hINYWi8upVY), 56 sn'lik Elbrus/Mont Blanc (14.12, hX1rJ7A4BFU), Hazar Denizi (15.12, n0HLlwvjCSk; repoda "006-hazar … Metricool" commit'i var). Pipeline'ın Elbrus videosu (W8G1BNnPpho, D1-kisa+D3-yazi, 35 sn) Studio'da açılmıyor ("Oops, something went wrong"); silinmiş olabilir. Sonuçlar: (a) D1/D3 örneklemi 7'den 5–6'ya düşüyor, (b) Elbrus konusu tekrar ediyor, (c) "Tuhaf Sınırlar #3" iki videoda kullanılmış. Analiz, Studio'daki gerçek yayın tarihlerini esas alır.
+11. **Etkileşim sıfıra yakın [Kesin] (2026-12-11):** 02–08.12 haftasında 6.684 izlenmede 0 yorum ve 0 paylaşım var. Son 28 günde toplam 3 yorum ve 6 paylaşım. D2-soru deneyi bu yüzden öne alındı.
 
 ## Uygulanacaklar (deney değil, kalıcı düzeltme — 7–13 Aralık partisinden itibaren)
-- **U1 – Sessizliği kısalt:** `rota-shorts-kod/scripts/voiceover.py` içinde `GAP_SCENE` 1,4 sn'den **0,35 sn**'ye düşsün. Sahne geçişi görsel olarak kalsın (whoosh/pop efekti boşluğu doldurur). Kuyruk (TOTAL_S = ses + 1,5 sn) aynı kalsın. GUNLUK.md'deki "1,4 sn sessizlik tasarım gereğidir" notunu güncelle. İlk videoda silencedetect ile 0,5 sn'den uzun sessizlik olmadığını doğrula.
-- **U2 – Yerle aç:** İlk sahne `desk` OLMASIN. İlk kare doğrudan yerin kendisi olsun: harita o yere odaklı, yer vurgulu ve adı etiketli, kancadaki iddianın görseli ilk 2 sn içinde başlasın (taşıma, sayaç, çizgi). `desk` + Rota yalnızca kapanışta kalabilir. Loop kuralı korunur: son sahne açılış kadrajına (aynı görünüm ve etiket) döner, böylece ilk ve son kare aynı olur.
-- **U3 – Yer adı ilk cümlede ve başlıkta:** Başlığın ilk 40 karakterinde yer adı geçsin. İlk cümle "…sanırsın", "bir ülke", "bir gemi" gibi adsız açılmasın.
-- **U4 – Kanıt 3 sn içinde:** Kancadaki rakam veya karşılaştırma en geç 3. saniyede ekranda olsun.
+- **U1 – Sessizliği kısalt:** `GAP_SCENE` 0,35 sn. **Uygulandı, 2026-12-11** (doğrulama: Lesotho ve Mısır mp4'lerinde `silencedetect=n=-35dB:d=0.5` yalnızca sondaki ~1,9 sn kuyruğu buluyor; eski Llívia videosunda 1,45 sn'lik 7 boşluk vardı). Kalıcı kural.
+- **U2 – Yerle aç:** İlk sahne `desk` değil; ilk karede yerin haritası, yer vurgulu ve adı etiketli. **Uygulandı, 2026-12-11** (Lesotho ve Mısır'da 0. sn karesi kontrol edildi). Loop kuralı korunur.
+- **U3 – Yer adı ilk cümlede ve başlıkta:** **Uygulandı, 2026-12-11** (7–13 partisinin 7 başlığının hepsinde yer adı ilk 40 karakterde). Kalıcı kural.
+- **U4 – Kanıt 3 sn içinde:** D3-yazi videolarında üst yazı sayesinde uygulanıyor (rakam 0. sn'de ekranda). Lesotho'da sayaç 1.400 m'ye 4,2. sn'de ulaşıyor. D3-yok videoları (Maldivler, Hudson, Sülün) henüz ölçülmedi. **Kısmen uygulandı**, madde aynen sürüyor.
 
 ## Aktif deneyler
-Her videonun `meta.json`'ına `"deney": "<kod>"` alanı yazılır. `analiz/yayin-gunlugu.csv` satırının sonuna `;<kod>` eklenir (6. sütun; deney yoksa `-`). Analiz görevi sonuçları bu koda göre gruplar.
+Her videonun `meta.json`'ına `"deney": "<kod>"` alanı yazılır. `analiz/yayin-gunlugu.csv` satırının sonuna `;<kod>` eklenir (6. sütun; deney yoksa `-`). Analiz görevi sonuçları bu koda göre ve Studio'daki gerçek yayın tarihine göre gruplar.
 
-| Kod | Deney | Kurulum | Başlangıç | Karar ölçütü |
-|---|---|---|---|---|
-| D1-kisa | Kısa format | Partideki 7 videonun 4'ü **32–40 sn** (3–4 bilgi, 70–90 kelime); 3'ü 48–55 sn (`D1-uzun`). Kısa ve uzun videolar günlere dönüşümlü dağılsın. | 7–13 Ara | Kısa grubun izlemeyi seçme ve ort. izlenme % medyanı uzun gruptan 5 puan iyiyse kısa format varsayılan olur. 2 parti (14 video) sonra karar. |
-| D3-yazi | Üst kanca yazısı (Ali onayladı, 2026-12-02) | Partideki 4 videoda (`D3-yazi`) ilk sahnede ekranın üst bölümünde (xy≈[540, 300], anchor middle, size 64–80, ink renk, kırmızı vurgulu tek kelime olabilir) 3–7 kelimelik kanca yazısı olsun; yazı ilk karede görünür ve ilk sahne boyunca kalır. Loop için kapanış sahnesi (açılış kadrajına dönen) aynı yazıyı taşır. Yazı soru ya da iddia olabilir ("Brezilya > ABD?", "Türkiye'nin sınırı 17 km"); rakamlar anlatımla birebir aynı olur. Diğer 3 videoda yazı olmaz (`D3-yok`). D1 ile çapraz dağıt: kısa+yazı 2, kısa+yok 2, uzun+yazı 2, uzun+yok 1. Yazı Rota'ya, haritadaki etiketlere veya altyazıya değmemeli (kontrol karesinde bak). | 7–13 Ara | Yazılı grubun izlemeyi seçme medyanı yazısız gruptan 4+ puan iyiyse kalıcı olur. 2 parti (14 video) sonra karar. |
-| D2-soru | Yorum sorusu | Son cümle izleyiciye o yerle ilgili cevaplanabilir bir soru sorsun ("Sence hangisi daha büyük: …?"). Kapanışta `cta` kutusunda soru yazılsın. Partinin yarısında uygula (`D2-soru`), diğer yarısında mevcut paylaşım çağrısı (`D2-yok`). | 21–27 Ara (D1 bitince) | Soru olan videolarda yorum/izlenme oranı belirgin şekilde yüksekse (en az 2 kat) kalıcı olur. |
+| Kod | Deney | Kurulum | Başlangıç | Karar ölçütü | Durum (2026-12-11) |
+|---|---|---|---|---|---|
+| D1-kisa | Kısa format | 7–13 ve 18–24 Ara partilerinde 7 videonun 4'ü **32–40 sn** (`D1-kisa`), 3'ü 48–55 sn (`D1-uzun`). | 7–13 Ara | Kısa grubun kaydırılmama ve ort. izlenme % medyanı uzun gruptan 5 puan iyiyse kısa format varsayılan olur. | **Üretim tamamlandı (2 parti), ölçüm sürüyor.** Ölçülebilen veri: D1-uzun 1 video (Mısır %66,1 / %44,9). D1-kisa: Lesotho 0 izlenme, Elbrus Studio'da yok, Maldivler 11.12'de yayınlanıyor. **Devam**; karar 18–24 partisi verisi gelince (en erken 2026-12-30). |
+| D3-yazi | Üst kanca yazısı (Ali onayladı, 2026-12-02) | 7–13 ve 18–24 Ara partilerinde 4 videoda ilk sahnede üstte 3–7 kelimelik kanca yazısı (`D3-yazi`), 3'ünde yok (`D3-yok`); D1 ile çapraz. | 7–13 Ara | Yazılı grubun kaydırılmama medyanı yazısız gruptan 4+ puan iyiyse kalıcı olur. | **Üretim tamamlandı (2 parti), ölçüm sürüyor.** D3-yazi: Mısır %66,1 (Lesotho 0 izlenme). D3-yok: henüz yayınlanan yok. **Devam.** |
+| D2-soru | Yorum sorusu | 25–31 Ara partisinde 7 videonun 4'ünde (`D2-soru`) son cümle izleyiciye o yerle ilgili, iki seçenekli ve cevabı doğrulanmış bir soru sorar; soru kapanıştaki `cta` kutusunda yazılı olur. 3 videoda mevcut kapanış (`D2-yok`). Günlere dönüşümlü dağıtılır. Bu partide D1/D3 uygulanmaz: süre 40–55 sn, üst yazı yok. | **25–31 Ara** (D1/D3 üretimi bittiği için başlatıldı, 2026-12-11) | Soru olan videolarda yorum/izlenme oranı en az 2 kat yüksekse kalıcı olur. 2 parti (25–31 Ara ve 1–7 Oca) sonra karar. | Başlıyor. |
 
-Aynı anda en fazla 2 deney (şu an D1 ve D3) çalışır. Bir videoda birden çok deney varsa kodları `+` ile birleştir (ör. `D1-kisa+D3-yazi`).
+Aynı anda en fazla 2 deney üretimde uygulanır. D1 ve D3'ün üretimi bitti; ikisinin ölçümü D2 ile paralel sürer (her video kendi koduyla ayrılır). Bir videoda birden çok deney varsa kodları `+` ile birleştir.
 
 ## Sıradaki adımlar (deney kuyruğu)
 - **D4 – Seri ve bağlantı:** Tuhaf Sınırlar ve "Harita yalan söylüyor" gibi seriler sürsün. Her seri bölümünün "Related video" alanı bir önceki bölüme bağlansın (Studio'da elle yapılır ya da yükleme betiğine eklenir; Ali'nin kararı).
+- **D6 – Pipeline dışı video karşılaştırması (yalnızca izleme, deney değil):** Grönland (07.12) bu hafta en iyi tutmayı gösterdi: 7. sn %91, 30. sn %46, ort. izlenme %51,0, süre 1:04. Kaynağı ve kurgusu pipeline'da yok. Ali kaynağını söylerse açılış yapısı U2 ile karşılaştırılır.
 - **D5 – Konu türü:** "Gerçek boyut / harita yanılgısı" videolarının ortalama izlenme yüzdesi daha yüksek mi? (Haritan sana yalan söylüyor %57,5, Okuldaki harita %55,4, Endonezya %58,6; Brezilya %41,3, Yeni Zelanda %43,5.) Veri karışık: kalıcı karar yok; analiz her hafta bakar.
 
 ## Ali'nin kararları (bekleyen)
@@ -53,6 +59,8 @@ Aynı anda en fazla 2 deney (şu an D1 ve D3) çalışır. Bir videoda birden ç
 2. **Ses kalitesi:** Seslendirmeyi bir video için dinleyip değerlendir. İstersen daha doğal bir Türkçe ses ya da kendi sesin A/B denenebilir.
 3. **Feed'e girmeyen videolar:** Kilimanjaro (biDn-ExomTs) ve Diomede (cR5DO5r3kP0) Studio'da herkese açık, kısıtlama/telif uyarısı görünmüyor (2026-12-02 kontrolü). Neden bilinmiyor. Analiz görevi bu durumun tekrar edip etmediğini izler; tekrar ederse ortak özellik aranır.
 4. **Related video bağlantısı:** Yükleme betiğine (tools/youtube_yukle.py) eklensin mi, yoksa Studio'da elle mi yapılacak?
+5. **Pipeline dışı yüklemeler ve takvim kayması (yeni, 2026-12-11):** Studio'da 07–15.12 arasında pipeline'da kaydı olmayan 5 video var (Grönland, Baarle "Tuhaf Sınırlar #3", Fransa saat dilimleri, 56 sn'lik Elbrus, Hazar). Pipeline videolarının tarihleri 1–4 gün kaymış. Pipeline'ın Elbrus videosu (W8G1BNnPpho) Studio'da açılmıyor. Bu videoları kim planlıyor (Metricool mu, elle mi)? Devam edecekse günlüğe kaydedilmeli; yoksa durdurulmalı. Tuhaf Sınırlar numaralandırması (#3 iki kez) ve Elbrus tekrarı da senin kararın. Analiz görevi Metricool'a dokunmaz.
+6. **Lesotho 0 izlenme (yeni, 2026-12-11):** Video herkese açık ama Shorts akışına hiç girmedi (Kilimanjaro ve Diomede'den sonra 3. vaka). YouTube uygulamasında açılıp açılmadığını ve "Shorts" olarak görünüp görünmediğini kontrol edebilirsin. Yeniden yükleme veya silme kararı senin; analiz görevi hiçbir şeyi değiştirmez.
 
 ## Deney geçmişi
 | Tarih | Kod | Sonuç | Karar |
@@ -60,6 +68,7 @@ Aynı anda en fazla 2 deney (şu an D1 ve D3) çalışır. Bir videoda birden ç
 | 2026-11-18 | Yanılgı kancası öne | Uygulandı (6/7). Kaydırılmama %45,8'den %48,1'e çıktı, ama en kötü iki video da yanılgıydı. | Etiket tek başına belirleyici değil; U3 ile birleştirildi |
 | 2026-11-18 | Türkiye referansı (2 video) | Karşılaştırma 13–16. sn'de geldi, ölçülemedi | 2. veya 3. cümlede tekrar dene (oneriler.md) |
 | 2026-11-18 | 4. sn'de kanıt, 12–15. sn ikinci kanca | Uygulanmadı | U2/U4 ve oneriler.md ile sürüyor |
+| 2026-12-11 | U1–U3 (kalıcı düzeltme) | 7–13 Ara partisinde uygulandı (silencedetect ve kare kontrolü). Tek ölçülebilir video Mısır: kaydırılmama %66,1 (kanal rekoru; 28 günlük medyan %45,1) | Kalıcı kural; etki 18–24 partisiyle teyit edilecek |
 
 ## Kaynaklar (araştırma, 2026-12-02)
 Bu kaynakların hepsi üçüncü taraf: rakamları kaynaksız, YouTube'un resmî kuralı değil. Kanalın kendi verisi önceliklidir.
