@@ -1,55 +1,63 @@
 1
-00:00:00,000 --> 00:00:02,210
-Küba, Karayipler'in en büyük adası;
+00:00:00,000 --> 00:00:02,860
+Kongo Nehri, dünyanın en derin nehri:
 
 2
-00:00:02,230 --> 00:00:04,730
-boyu yaklaşık bin iki yüz elli kilometre.
+00:00:02,984 --> 00:00:05,894
+ölçülen derinliği en az iki yüz yirmi metre.
 
 3
-00:00:04,850 --> 00:00:06,690
-Bu, İstanbul ile Van arası kadar;
+00:00:06,018 --> 00:00:08,068
+Boyu yaklaşık dört bin yedi yüz kilometre;
 
 4
-00:00:06,710 --> 00:00:09,990
-iki şehir arası kuş uçuşu bin iki yüz altmış kilometre.
+00:00:08,088 --> 00:00:11,298
+Türkiye'nin doğudan batıya uzunluğunun yaklaşık üç katı.
 
 5
-00:00:10,109 --> 00:00:14,739
-Florida'ya en yakın yeri ise, yalnızca yüz elli kilometre kadar uzakta.
+00:00:11,416 --> 00:00:14,356
+Ekvator'u iki kez geçen tek büyük nehir de o:
 
 6
-00:00:14,859 --> 00:00:17,329
-Başkent Havana, adanın kuzeybatı kıyısında;
+00:00:14,480 --> 00:00:15,640
+önce kuzeye çıkıyor,
 
 7
-00:00:17,349 --> 00:00:19,679
-aynı zamanda ülkenin en kalabalık şehri,
+00:00:15,660 --> 00:00:17,630
+sonra yeniden güneye dönüyor.
 
 8
-00:00:19,699 --> 00:00:22,509
-ve Karayipler'in en büyük şehirlerinden biri.
+00:00:17,754 --> 00:00:20,944
+Denize her saniye ortalama kırk bir bin metreküp su döküyor;
 
 9
-00:00:22,622 --> 00:00:26,492
-Yaklaşık on milyon kişinin yaşadığı ülkenin, binlerce ada ve adacığı var;
+00:00:20,964 --> 00:00:24,114
+bu, saniyede yaklaşık on altı olimpik havuz demek.
 
 10
-00:00:26,512 --> 00:00:30,612
-en büyüğü, yaklaşık iki bin iki yüz kilometrekarelik Gençlik Adası.
+00:00:24,230 --> 00:00:26,440
+İki ülke adını bu nehirden alıyor:
 
 11
-00:00:30,724 --> 00:00:35,344
-En yüksek noktası ise, adanın doğusundaki Sierra Maestra dağlarında yükselen,
+00:00:26,565 --> 00:00:28,855
+Kongo Cumhuriyeti ve Demokratik Kongo.
 
 12
-00:00:35,364 --> 00:00:38,354
-bin dokuz yüz yetmiş dört metrelik Turquino Zirvesi.
+00:00:28,980 --> 00:00:31,060
+Başkentleri Brazavil ile Kinşasa,
 
 13
-00:00:38,467 --> 00:00:40,267
-Peki sence Küba mı daha büyük,
+00:00:31,080 --> 00:00:33,370
+nehrin iki yakasında karşı karşıya;
 
 14
-00:00:40,287 --> 00:00:41,417
-yoksa İzlanda mı?
+00:00:33,390 --> 00:00:36,810
+dünyada böyle birbirini gören başka başkent çifti yok.
+
+15
+00:00:36,923 --> 00:00:38,843
+Peki sence hangisi daha derin:
+
+16
+00:00:38,969 --> 00:00:41,159
+Kongo Nehri mi, İstanbul Boğazı mı?
