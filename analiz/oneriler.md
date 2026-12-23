@@ -16,7 +16,7 @@ Not: 7 Short yayınlandı, 7'si de Shorts akışına girdi. Haftalık izlenme 8.
 - U3 (kalıcı): Yer adı başlığın ilk 40 karakterinde ve ilk cümlede geçer.
 - U4 (büyük ölçüde uygulandı): Kancadaki rakam ya da karşılaştırma en geç 3. saniyede etiket ya da sayaçla ekranda olur.
 - U5 (kısmen uygulandı): En geç 4,5. saniyede yeni bir görsel olay olur.
-- U6 (ALİ ONAYI BEKLİYOR): Üst kanca yazısı deneyi kazandı, ama kalıcı kullanımı onaya bağlı. Yalnızca yol-haritasi.md "Ali'nin kararları" madde 8'de Ali'nin notuyla "onaylandı" yazıyorsa bu partinin 7 videosunun hepsinde ilk sahnede 3–7 kelimelik üst yazı kullan. Yazmıyorsa üst yazı YOK (varsayılan tasarım).
+- U6 (ONAYLANDI, Ali, 2026-12-23; kalıcı kural): Bu partinin 7 videosunun hepsinde (D2-soru ve D2-yok) ilk sahnede üstte 3–7 kelimelik kanca yazısı kullan. Dayanak: yol-haritasi.md "Ali'nin kararları" madde 8.
 - D1 (üretimi bitti, karar 2026-12-30) ve D3 (sonuçlandı): "D1-…" ve "D3-…" kodlarını yazma. Süre 40–55 sn.
 - D2-soru deneyi, 2. ve son parti (1–7 Ocak 2027, 7 video): 2, 4 ve 6 Ocak `D2-soru`; 1, 3, 5 ve 7 Ocak `D2-yok`. `D2-soru` videolarında son cümle o yerle ilgili, iki seçenekli ve cevabı doğrulanmış bir soru sorar; aynı soru kapanıştaki `cta` kutusunda yazılı olur. `D2-yok` videolarında mevcut kapanış kalır.
 - D8 bu partide UYGULANMAZ (8–14 Ocak partisi için sırada).
