@@ -1,0 +1,87 @@
+1
+00:00:00,000 --> 00:00:01,350
+Ünlü Niagara Şelalesi,
+
+2
+00:00:01,370 --> 00:00:03,270
+on bir kilometre geriye yürüdü.
+
+3
+00:00:03,393 --> 00:00:05,153
+Peki bir şelale nasıl yürür?
+
+4
+00:00:05,280 --> 00:00:06,700
+On bin yılı aşkın süre önce,
+
+5
+00:00:06,720 --> 00:00:10,110
+Ontario Gölü'ne çok daha yakın bir yerde dökülüyordu.
+
+6
+00:00:10,229 --> 00:00:12,969
+Üstteki kaya sert, alttaki ise yumuşak.
+
+7
+00:00:13,093 --> 00:00:14,633
+Su, alttaki kayayı oyuyor;
+
+8
+00:00:14,653 --> 00:00:17,183
+üstteki sert kaya boşlukta kalınca kopup düşüyor
+
+9
+00:00:17,203 --> 00:00:18,523
+ve şelale geriliyor.
+
+10
+00:00:18,642 --> 00:00:21,122
+Eskiden yılda bir metre kadar geriliyordu;
+
+11
+00:00:21,142 --> 00:00:23,782
+bugün bu hız, otuz santimetrenin altında.
+
+12
+00:00:23,900 --> 00:00:24,730
+Bunun bir nedeni,
+
+13
+00:00:24,750 --> 00:00:26,220
+suyun önemli bir bölümünün
+
+14
+00:00:26,240 --> 00:00:28,320
+elektrik santrallerine verilmesi.
+
+15
+00:00:28,441 --> 00:00:29,851
+Üstelik turizm sezonunda,
+
+16
+00:00:29,871 --> 00:00:31,101
+şelaleden akan su,
+
+17
+00:00:31,121 --> 00:00:33,941
+geceleri gündüzün yarısına kadar kısılıyor.
+
+18
+00:00:34,059 --> 00:00:37,429
+1848'de ise, nehrin ağzını buz tıkadı;
+
+19
+00:00:37,449 --> 00:00:39,459
+Niagara, bir günden uzun süre
+
+20
+00:00:39,479 --> 00:00:41,469
+neredeyse tamamen sustu.
+
+21
+00:00:41,583 --> 00:00:42,713
+Ve şelale, her yıl
+
+22
+00:00:42,733 --> 00:00:45,093
+Erie Gölü'ne biraz daha yaklaşıyor.
